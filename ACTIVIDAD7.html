@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio Responsivo Colorido</title>
+
+    <style>
+        /* Estilos base */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            color: white; /* Todo el texto en blanco */
+        }
+
+        header {
+            background-color: #051588;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Contenedor principal con Flexbox */
+        .container {
+            display: flex;
+            flex: 1;
+            flex-wrap: wrap;
+        }
+
+        .barramenu {
+            background-color: #15279e;
+            flex: 1;
+            min-width: 200px;
+            padding: 20px;
+        }
+
+        .principal {
+            background-color: #101371;
+            flex: 3;
+            min-width: 300px;
+            padding: 20px;
+        }
+
+        .infoextra {
+            background-color: #5478f8;
+            flex: 1;
+            min-width: 200px;
+            padding: 20px;
+        }
+
+        footer {
+            background-color: #333;
+            text-align: center;
+            padding: 10px;
+        }
+
+        /* Imagen responsiva */
+        .imagen-principal {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        /* Media Query */
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Mi Sitio Web Responsivo</h1>
+    </header>
+
+    <div class="container">
+        <div class="barramenu">
+            <h3>Menú</h3>
+            <p>Este es el lateral azul.</p>
+        </div>
+        
+        <div class="principal">
+            <h2>Contenido Principal</h2>
+            <p>Yo soy el área azul más fuerte. En pantallas grandes soy ancho, en móviles me estiro.</p>
+
+            <!-- Imagen -->
+            <img src="gumball.png" alt="Imagen de ejemplo" class="imagen-principal">
+        </div>
+
+        <div class="infoextra">
+            <h3>Info Extra</h3>
+            <p>Un toque de celeste para variar.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Derechos reservados Christopher Chable &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
